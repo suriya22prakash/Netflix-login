@@ -1,0 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+.login-page {
+	min-height: 100vh;
+	color: #fff;
+	background: linear-gradient(90deg, rgba(0, 0, 0, .78), rgba(0, 0, 0, .48)),
+		radial-gradient(circle at 75% 20%, #4a1013 0, #1b0d0f 28%, #080808 68%);
+	font-family: Roboto, Arial, sans-serif;
+}
+
+.login-header {
+	padding: 25px 4%;
+}
+
+.brand-name {
+	color: #e50914;
+	font-size: 2rem;
+	font-weight: 700;
+	letter-spacing: 1px;
+}
+
+.login-panel {
+	width: min(100% - 48px, 450px);
+	margin: 40px auto 0;
+	padding: 60px 68px 90px;
+	box-sizing: border-box;
+	border-radius: 4px;
+	background: rgba(0, 0, 0, .76);
+}
+
+.login-panel h1 {
+	margin: 0 0 28px;
+	font-size: 2rem;
+}
+
+.login-panel input:not([type="checkbox"]) {
+	width: 100%;
+	margin-bottom: 16px;
+	padding: 17px;
+	box-sizing: border-box;
+	border: 0;
+	border-radius: 4px;
+	outline: 0;
+	color: #fff;
+	background: #333;
+	font: inherit;
+}
+
+.login-panel input:not([type="checkbox"]):focus {
+	background: #454545;
+	box-shadow: 0 0 0 2px #fff;
+}
+
+.login-panel button {
+	width: 100%;
+	margin-top: 8px;
+	padding: 16px;
+	border: 0;
+	border-radius: 4px;
+	color: #fff;
+	background: #e50914;
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.login-panel button:hover {
+	background: #f6121d;
+}
+
+.login-error {
+	display: block;
+	margin-top: 12px;
+	color: #e87c03;
+	font-size: .85rem;
+}
+
+.login-options {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 12px;
+	color: #b3b3b3;
+	font-size: .8rem;
+}
+
+.login-options label {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.login-options input[type="checkbox"] {
+	accent-color: #737373;
+}
+
+.login-panel a {
+	color: #b3b3b3;
+	text-decoration: none;
+}
+
+.login-panel a:hover {
+	text-decoration: underline;
+}
+
+.signup-prompt {
+	margin: 55px 0 0;
+	color: #737373;
+}
+
+.signup-prompt a {
+	color: #fff;
+}
+
+@media (max-width: 600px) {
+	.login-header {
+		padding: 20px 24px;
+	}
+
+	.login-panel {
+		width: 100%;
+		margin-top: 20px;
+		padding: 45px 24px 80px;
+		background: rgba(0, 0, 0, .78);
+	}
+}
+
+.dashboard-page {
+	min-height: 100vh;
+	padding-bottom: 60px;
+	color: #fff;
+	background: linear-gradient(120deg, rgba(0, 0, 0, .95) 10%, rgba(27, 13, 15, .88) 54%, rgba(96, 11, 18, .7)),
+		radial-gradient(circle at 85% 15%, #8d1720 0, #220c10 35%, #080808 75%);
+	font-family: Roboto, Arial, sans-serif;
+}
+
+.dashboard-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 25px 5%;
+	border-bottom: 1px solid rgba(255, 255, 255, .12);
+}
+
+.profile-button {
+	width: 38px;
+	height: 38px;
+	border: 0;
+	border-radius: 4px;
+	color: #fff;
+	background: #e50914;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.dashboard-hero {
+	max-width: 850px;
+	margin: 0 auto;
+	padding: 130px 24px 90px;
+	text-align: center;
+}
+
+.dashboard-eyebrow {
+	margin: 0 0 16px;
+	color: #e50914;
+	font-size: .78rem;
+	font-weight: 700;
+	letter-spacing: 2px;
+}
+
+.dashboard-hero h1 {
+	margin: 0;
+	font-size: clamp(2.4rem, 6vw, 4.8rem);
+	line-height: 1.05;
+}
+
+.dashboard-subtitle {
+	margin: 24px 0 34px;
+	color: #d2d2d2;
+	font-size: 1.2rem;
+}
+
+.dashboard-action {
+	padding: 15px 28px;
+	border: 0;
+	border-radius: 4px;
+	color: #fff;
+	background: #e50914;
+	font: inherit;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.dashboard-action:hover {
+	background: #f6121d;
+}
+
+.dashboard-stats {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 16px;
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.dashboard-stat {
+	padding: 26px;
+	border: 1px solid rgba(255, 255, 255, .14);
+	border-radius: 4px;
+	background: rgba(0, 0, 0, .38);
+}
+
+.dashboard-stat strong,
+.dashboard-stat span {
+	display: block;
+}
+
+.dashboard-stat strong {
+	margin-bottom: 8px;
+	font-size: 1.2rem;
+}
+
+.dashboard-stat span {
+	color: #a7a7a7;
+	font-size: .9rem;
+}
+
+@media (max-width: 600px) {
+	.dashboard-hero {
+		padding-top: 90px;
+	}
+
+	.dashboard-stats {
+		grid-template-columns: 1fr;
+	}
+}
